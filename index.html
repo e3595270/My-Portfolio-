@@ -18,6 +18,13 @@
 
         <!-- Use the nav area to add the website navigation menu. -->
         <nav>
+            <div class="mobile-nav-header">
+                <span class="nav-label">Navigation</span>
+                <button class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+                    &#9776; Menu
+                </button>
+            </div>
+
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="Gallery.html">Gallery</a></li>
@@ -28,6 +35,14 @@
 
         <!-- Use the main area to add the main content of the webpage -->
         <main>
+
+            <section class="video-tour">
+                <h2>Quick Site Tour</h2>
+                <video controls>
+                    <source src="media/Intro_Video.mp4" type="video/mp4">
+                    <p>Your browser does not support HTML5 video. Use the navigation menu to explore my Gallery, About Me, Price Range & Guideliens, and Contact pages.</p>
+                </video>
+            </section>
 
             <section class="intro-box">   
                 <h2 class="intro-heading">Introduction</h2>
@@ -48,6 +63,7 @@
             <p>&copy; Copyright by Sanjuana Salazar Morales, 2026</p>
         
         </footer>
-	
+
+        <script src="script.js"></script>
 </body>
 </html>
